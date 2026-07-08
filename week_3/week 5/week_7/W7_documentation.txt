@@ -1,0 +1,22 @@
+Week 7 Documentation
+
+Bug found in main.py:
+- Missing import statement.
+- Missing function call to calculate_total().
+- Missing __name__ == "__main__" statement.
+
+Fixes:
+- Imported calculate_total from food_order.py.
+- Called calculate_total(price, quantity).
+- Added the main execution block.
+
+Validation:
+- Invalid price returns "invalid price".
+- Invalid quantity returns "invalid quantity".
+
+Testing:
+Run:
+pytest
+
+Expected result:
+6 tests passed.
