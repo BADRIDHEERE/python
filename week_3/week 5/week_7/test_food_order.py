@@ -1,10 +1,10 @@
 from food_order import calculate_total
 
 def test_order1():
-    assert calculate_total(10, 2) == 20
+    assert calculate_total(10, 3) == 30
 
 def test_order2():
-    assert calculate_total(10, 3) == 30
+    assert calculate_total(15, 2) == 30
 
 def test_order3():
     assert calculate_total(20, 5) == 100
